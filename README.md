@@ -1,26 +1,26 @@
-# Estrutura INEMA — a IA que trabalha todo dia, vista por dentro
+# Estrutura ARCKHÉ AI — a IA que trabalha todo dia, vista por dentro
 
-[![Estrutura INEMA: por dentro da estrutura](guia/assets/banner.jpg)](https://inematds.github.io/exb-pub/guia/)
+[![Estrutura ARCKHÉ AI: por dentro da estrutura](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-Esta é a visão geral da estrutura de IA que o INEMA usa todos os dias, no formato de apresentação: nove camadas (de quem decide até a máquina), o caminho de um pedido do celular até a publicação, as oito regras que seguram tudo e os degraus de autonomia AL3 a AL6. Serve para quem já usa o Claude Code ou o Codex, ou quer começar, e quer montar a própria estrutura de agentes. Entrega a ordem para montar a sua, em oito passos, com um guia aberto em cada passo. É só ler; para montar, basta o agente da sua assinatura.
+Esta é a visão geral da estrutura de IA que o ARCKHÉ AI usa todos os dias, no formato de apresentação: nove camadas (de quem decide até a máquina), o caminho de um pedido do celular até a publicação, as oito regras que seguram tudo e os degraus de autonomia AL3 a AL6. Serve para quem já usa o Claude Code ou o Codex, ou quer começar, e quer montar a própria estrutura de agentes. Entrega a ordem para montar a sua, em oito passos, com um guia aberto em cada passo. É só ler; para montar, basta o agente da sua assinatura.
 
 **Pedido para colar na sua IA (Claude Code ou Codex):**
 
-> Leia o guia https://inematds.github.io/exb-pub/guia/ e o repositório https://github.com/inematds/exb-pub (README e PLAYBOOK). Me faça até cinco perguntas sobre como eu uso IA hoje. Depois me diga em qual degrau (AL1 a AL6) eu estou e por qual dos oito passos eu devo começar, e abra o guia desse passo. Não instale nem mude nada antes do meu sim.
+> Leia o guia https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ e o repositório https://github.com/linnoff88-dev/arckhe-exb-pub (README e PLAYBOOK). Me faça até cinco perguntas sobre como eu uso IA hoje. Depois me diga em qual degrau (AL1 a AL6) eu estou e por qual dos oito passos eu devo começar, e abra o guia desse passo. Não instale nem mude nada antes do meu sim.
 
 ## 📖 Guia de uso
 
-Guia completo (landing + visão geral + a ordem de montar): **https://inematds.github.io/exb-pub/guia/**
+Guia completo (landing + visão geral + a ordem de montar): **https://linnoff88-dev.github.io/arckhe-exb-pub/guia/**
 
 ## As três visões
 
 | Visão | Onde | O que traz |
 |---|---|---|
-| **Roadmap** (entender) | [o guia](https://inematds.github.io/exb-pub/guia/) | camadas, caminho de um pedido, regras, degraus, os 8 passos |
+| **Roadmap** (entender) | [o guia](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) | camadas, caminho de um pedido, regras, degraus, os 8 passos |
 | **Playbook** (construir do zero) | [PLAYBOOK.md](PLAYBOOK.md) | da pasta vazia à estrutura mínima: regras, skill, trava, registros, ronda agendada |
 | **Kit** (as peças prontas) | a tabela abaixo | cada peça tem o seu repositório e o seu guia |
 
@@ -28,20 +28,20 @@ Guia completo (landing + visão geral + a ordem de montar): **https://inematds.g
 
 | Passo | Peça | Camada | Guia |
 |---|---|---|---|
-| 1 | Agente por peças | Motores, Regras | https://inematds.github.io/agente-por-pecas-kit/guia/ |
-| 2 | Fluxo salvo (skills) | Regras e saber | https://inematds.github.io/fluxo-salvo/guia/ |
-| 3 | Explicavideos · r7ex · rtex | Linhas de produção | https://inematds.github.io/explicavideos/guia/ · https://inematds.github.io/r7ex/guia/ · https://inematds.github.io/rtex/guia/ |
-| 4 | inemaccbot · Jarvis (openpcbotv3) | Canais | https://inematds.github.io/inemaccbot/guia/ · https://inematds.github.io/openpcbotv3/guia/ |
-| 5 | Controle AL6 · Portão das 5 perguntas | Regras e saber | https://inematds.github.io/controle-al6/guia/ · https://inematds.github.io/portao-5-perguntas/guia/ |
-| 6 | Execução longa · Espera sem você (Vigia) | Operação contínua | https://inematds.github.io/execucao-longa/guia/ · https://inematds.github.io/espera-sem-voce/guia/ |
-| 7 | Zelador (aponta e propõe; você decide) | Memória e aprendizado | https://inematds.github.io/zelador/guia/ |
-| 8 | EngineBridge (núcleo pronto; ligação aos sistemas pendente) | Motores | https://inematds.github.io/enginebridge/guia/ |
-| — | INEMA Design · yt-pubx | Regras · Publicação | https://inematds.github.io/inema-design/guia/ · https://inematds.github.io/yt-pubx/guia/ |
-| antes e depois | Nível de IA · Visão AL6 | medir o degrau | https://inematds.github.io/nivel-ia/guia/ · https://inematds.github.io/visao-al6/guia/ |
+| 1 | Agente por peças | Motores, Regras | https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ |
+| 2 | Fluxo salvo (skills) | Regras e saber | https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ |
+| 3 | Explicavideos · r7ex · rtex | Linhas de produção | https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ · https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ · https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ |
+| 4 | inemaccbot · Jarvis (openpcbotv3) | Canais | https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ · https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ |
+| 5 | Controle AL6 · Portão das 5 perguntas | Regras e saber | https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ · https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ |
+| 6 | Execução longa · Espera sem você (Vigia) | Operação contínua | https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ · https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ |
+| 7 | Zelador (aponta e propõe; você decide) | Memória e aprendizado | https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ |
+| 8 | EngineBridge (núcleo pronto; ligação aos sistemas pendente) | Motores | https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ |
+| — | ARCKHÉ AI Design · yt-pubx | Regras · Publicação | https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ · https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ |
+| antes e depois | Nível de IA · Visão AL6 | medir o degrau | https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ · https://linnoff88-dev.github.io/arckhe-exb-pub/guia/ |
 
-**Aplicado a negócios:** a mesma estrutura em sete negócios, com o Comércio testado de ponta a ponta: [Estrutura INEMA nos negócios](https://inematds.github.io/exb-negocios/guia/).
+**Aplicado a negócios:** a mesma estrutura em sete negócios, com o Comércio testado de ponta a ponta: [Estrutura ARCKHÉ AI nos negócios](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/).
 
-**Onde baixar?** Não há instalador: a estrutura é feita de peças, cada uma no seu repositório. Este repositório é https://github.com/inematds/exb-pub e traz o mapa (o guia) e o playbook.
+**Onde baixar?** Não há instalador: a estrutura é feita de peças, cada uma no seu repositório. Este repositório é https://github.com/linnoff88-dev/arckhe-exb-pub e traz o mapa (o guia) e o playbook.
 
 ---
 
@@ -64,7 +64,7 @@ Não há nada para instalar neste repositório: o guia é uma página estática.
 
 ### Como os números do guia foram contados (20/12/2026)
 
-Os números da seção "Medido" são da estrutura do INEMA, contados na máquina dela. Para recontar, na mesma máquina:
+Os números da seção "Medido" são da estrutura do ARCKHÉ AI, contados na máquina dela. Para recontar, na mesma máquina:
 
 | Número | Comando |
 |---|---|
@@ -73,7 +73,7 @@ Os números da seção "Medido" são da estrutura do INEMA, contados na máquina
 | 119 rotinas agendadas | `systemctl --user list-timers --all --no-legend \| wc -l` |
 | 73 skills ativas + 83 na reserva | `ls -d ~/.claude/skills/*/ \| wc -l` e `ls -d ~/projetos/skills-reserva/.claude/skills/*/ \| wc -l` |
 | 208 vídeos em 30 dias (198 públicos, 10 agendados), 16 canais | linhas de `~/.local/share/yt-pubx/historico.jsonl` com `data` de 20/11 a 20/12/2026; contar `privacy.privacyStatus` e `canal` distintos |
-| 11% → 61% em 90 dias | exemplo de medição do kit [Nível de IA](https://inematds.github.io/nivel-ia/guia/) (novembro de 2026) |
+| 11% → 61% em 90 dias | exemplo de medição do kit [Nível de IA](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) (novembro de 2026) |
 
 ## O processo, do início ao fim
 
@@ -85,10 +85,10 @@ Como este guia é feito e atualizado. Legenda: 🧠 sessão com o Nei · ⚙️ 
 | 2 | Recontar os números | os comandos da tabela acima | ⚙️ |
 | 3 | Gerar capa, banners (PT/EN/ES) e fotos pelo Codex da assinatura | `gerar-capa.cjs --gerador auto`, `gerar-banner.sh`, `gerar-foto.sh` (skill `projetos-landing-guia`) | ⚙️ |
 | 4 | Escrever o corpo em PT | `~/projetos/output/exb-pub-guia/corpo.pt.html` | 🤖 + 🧠 |
-| 5 | Montar e traduzir | `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py exb-pub --monta` e `--idiomas` (tradução pelo `inema-traduz`) | ⚙️ |
+| 5 | Montar e traduzir | `python3 ~/.claude/skills/projetos-landing-guia/assets/novo-guia.py exb-pub --monta` e `--idiomas` (tradução pelo `arckhe-traduz`) | ⚙️ |
 | 6 | Conferir o padrão | `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py ~/projetos/exb-pub` até "PRONTO" + prints de 1366 e 420 px | ⚙️ |
 | 7 | Revisão independente | agente novo, que não escreveu a página | 🤖 |
-| 8 | Publicar | commit + push; GitHub Pages serve `https://inematds.github.io/exb-pub/guia/` | 🧠 |
+| 8 | Publicar | commit + push; GitHub Pages serve `https://linnoff88-dev.github.io/arckhe-exb-pub/guia/` | 🧠 |
 
 ## Licença
 

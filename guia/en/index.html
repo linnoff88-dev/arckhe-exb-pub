@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>INEMA Setup — a look inside the AI that works every day</title>
-<meta name="description" content="See how INEMA runs AI every day. Explore the layers, components, and rules, and follow a request through the system. Build your own setup with a free guide for each step.">
-<meta property="og:title" content="INEMA Setup: inside the AI that works every day">
-<meta property="og:description" content="Explore the layers, components, and rules. See what to build at each step. Free at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/exb-pub/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/exb-pub/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/exb-pub/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/exb-pub/guia/es/">
+<title>ARCKHÉ AI Setup — a look inside the AI that works every day</title>
+<meta name="description" content="See how ARCKHÉ AI runs AI every day. Explore the layers, components, and rules, and follow a request through the system. Build your own setup with a free guide for each step.">
+<meta property="og:title" content="ARCKHÉ AI Setup: inside the AI that works every day">
+<meta property="og:description" content="Explore the layers, components, and rules. See what to build at each step. Free at arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -342,11 +343,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="logo" href="#top">🧭 INEMA Setup</a>
+    <a class="logo" href="#top">ARCKHÉ AI Setup</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-exb-pub" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections"><a href="#visao">Overview</a><a href="#jeitos">Build your own</a><a href="#semana">In 7 days</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
@@ -355,12 +354,12 @@
 <header class="hero" id="top"><div class="wrap">
 <div class="h-top">
 <h1>
-<span class="marcao"><span class="nm">INEMA Setup</span> <span class="esp">A look inside the AI that works every day</span></span><span class="vh">: </span>
-<span class="manchete"><span class="l">INEMA shows how it works.</span> <span class="l">You see every piece.</span> <span class="l"><em>Build yours in order.</em></span></span>
+<span class="marcao"><span class="nm">ARCKHÉ AI Setup</span> <span class="esp">A look inside the AI that works every day</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">ARCKHÉ AI shows how it works.</span> <span class="l">You see every piece.</span> <span class="l"><em>Build yours in order.</em></span></span>
 </h1>
 <p class="lead">Start with an agent that does everything on its own, and you end up with disconnected pieces. You have no rules, no record of what happened, and no chance to approve the work. See the layers and rules, then follow a request from your phone all the way to publication. You’ll see what to build first and what comes next, with a free guide for each step.</p>
 </div>
-<figure class="f2"><img alt="INEMA Setup banner showing the layers, pieces, and rules inside the AI system" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
+<figure class="f2"><img alt="ARCKHÉ AI Setup banner showing the layers, pieces, and rules inside the AI system" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copy the prompt and get started</a>
@@ -379,7 +378,7 @@
 
 <section id="resumo"><div class="wrap"><div class="col">
 <p class="kicker">In one sentence</p>
-<p class="frase"><strong>You want the AI to work every day in a system you own, even when you have no questions for it.</strong> This page shows the system INEMA uses today and covers three things.</p>
+<p class="frase"><strong>You want the AI to work every day in a system you own, even when you have no questions for it.</strong> This page shows the system ARCKHÉ AI uses today and covers three things.</p>
 <ul class="tres-j">
 <li>An overview of the nine layers, from the person in charge to the machine.</li>
 <li>How a request goes from your phone to publication, including where you give your approval.</li>
@@ -389,7 +388,7 @@
 </div>
 
 <div class="lamina-box" id="visao">
-<p class="lamina">INEMA · Overview · 01 / 07</p>
+<p class="lamina">ARCKHÉ AI · Overview · 01 / 07</p>
 <h2>Nine layers, from the person in charge to the machine</h2>
 <p class="sub">Each layer solves a problem. The top layers take in and organize the work. The middle layers produce it. The bottom layers keep the system running and learning. To get started, you only need layers 1, 3, and 4.</p>
 <ol class="camadas9">
@@ -434,7 +433,7 @@
 <figure class="largo topo-sec"><img alt="Banner about setting up your AI workflow, with six cards showing the steps" height="788" loading="lazy" src="../assets/banner-grade-en.jpg" width="1400"/></figure>
 <hr class="risco"/>
 <p class="kicker">How it works</p>
-<p class="lamina">INEMA · One request from start to finish · 02 / 07</p>
+<p class="lamina">ARCKHÉ AI · One request from start to finish · 02 / 07</p>
 <h2>How a request goes from your phone to publication</h2>
 <p class="sub">In this real example, you send a reel topic through Telegram. You handle step 1. In step 7, you choose how to approve the reel. Your request can count as approval, or you can ask the workflow to pause and show you a preview before publishing.</p>
 <div class="passos">
@@ -564,37 +563,37 @@
 <h3>Build your own in eight steps</h3>
 <p class="bom">Start with the first step. Each step works on its own and sets up the next one.</p>
 <ol class="monte8">
-<li><b>Set up an agent in the terminal with a rules file.</b> Spell out what it can do, what’s off-limits, and how you like to work. See the <a href="https://inematds.github.io/agente-por-pecas-kit/guia/" target="_blank" rel="noopener">Modular Agent</a> guide.</li>
-<li><b>Turn a recurring task into a skill.</b> Save the steps that worked so the AI can follow them next time. See the <a href="https://inematds.github.io/fluxo-salvo/guia/" target="_blank" rel="noopener">Saved Workflow</a> guide.</li>
-<li><b>Build your first production workflow.</b> Pick something you deliver every week and automate it from start to finish. See the guides for <a href="https://inematds.github.io/explicavideos/guia/" target="_blank" rel="noopener">Explicavideos</a> · <a href="https://inematds.github.io/r7ex/guia/" target="_blank" rel="noopener">r7ex</a>.</li>
-<li><b>Set up a channel for requests from your phone.</b> A bot with a queue lets you send requests and track progress from anywhere. See the <a href="https://inematds.github.io/inemaccbot/guia/" target="_blank" rel="noopener">inemaccbot</a> guide.</li>
-<li><b>Add safeguards and require approval.</b> The AI prepares the work, and you give the go-ahead. Once those safeguards are in place, let it run on its own. See the guides for <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">AL6 Controls</a> · <a href="https://inematds.github.io/portao-5-perguntas/guia/" target="_blank" rel="noopener">5-Question Approval Gate</a>.</li>
-<li><b>Let the system run on its own.</b> Schedule recurring work. For tasks that take hours, set a goal with a clear way to verify completion. See the guides for <a href="https://inematds.github.io/execucao-longa/guia/" target="_blank" rel="noopener">Long-Running Tasks</a> · <a href="https://inematds.github.io/espera-sem-voce/guia/" target="_blank" rel="noopener">Unattended Waiting</a>.</li>
-<li><b>Monitor the system and learn from failures.</b> Keep a failure log and set up an overnight check that reports back in the morning. See the <a href="https://inematds.github.io/zelador/guia/" target="_blank" rel="noopener">Zelador</a> guide.</li>
-<li><b>Keep running when the quota runs out.</b> Set up a second account or choose a backup engine to take over. See the <a href="https://inematds.github.io/enginebridge/guia/" target="_blank" rel="noopener">EngineBridge</a> guide.</li>
+<li><b>Set up an agent in the terminal with a rules file.</b> Spell out what it can do, what’s off-limits, and how you like to work. See the <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Modular Agent</a> guide.</li>
+<li><b>Turn a recurring task into a skill.</b> Save the steps that worked so the AI can follow them next time. See the <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Saved Workflow</a> guide.</li>
+<li><b>Build your first production workflow.</b> Pick something you deliver every week and automate it from start to finish. See the guides for <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Explicavideos</a> · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">r7ex</a>.</li>
+<li><b>Set up a channel for requests from your phone.</b> A bot with a queue lets you send requests and track progress from anywhere. See the <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">inemaccbot</a> guide.</li>
+<li><b>Add safeguards and require approval.</b> The AI prepares the work, and you give the go-ahead. Once those safeguards are in place, let it run on its own. See the guides for <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">AL6 Controls</a> · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">5-Question Approval Gate</a>.</li>
+<li><b>Let the system run on its own.</b> Schedule recurring work. For tasks that take hours, set a goal with a clear way to verify completion. See the guides for <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Long-Running Tasks</a> · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Unattended Waiting</a>.</li>
+<li><b>Monitor the system and learn from failures.</b> Keep a failure log and set up an overnight check that reports back in the morning. See the <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Zelador</a> guide.</li>
+<li><b>Keep running when the quota runs out.</b> Set up a second account or choose a backup engine to take over. See the <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">EngineBridge</a> guide.</li>
 </ol>
-<p class="mut">Check your autonomy level before and after with <a href="https://inematds.github.io/nivel-ia/guia/" target="_blank" rel="noopener">AI Level</a> · <a href="https://inematds.github.io/visao-al6/guia/" target="_blank" rel="noopener">AL6 Vision</a>.</p>
+<p class="mut">Check your autonomy level before and after with <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">AI Level</a> · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">AL6 Vision</a>.</p>
 <p class="analogia">Like in everyday life: building a house. Start with the foundation, then add the walls and roof. The door goes in before the alarm.</p>
 </div>
 </article>
 </div>
-<p class="lamina lamina-tab">INEMA · The components · 06 / 07</p>
+<p class="lamina lamina-tab">ARCKHÉ AI · The components · 06 / 07</p>
 <div class="tabela-wrap">
 <table class="tabela">
 <thead><tr><th>Component</th><th>What it does</th><th>Layer</th><th>Public guide</th></tr></thead>
 <tbody>
-<tr><th>Jarvis (openpcbotv3)</th><td>Personal assistant you can access through Telegram or the dashboard, with a queue, memory, and tools</td><td>Channels</td><td><a href="https://inematds.github.io/openpcbotv3/guia/" target="_blank" rel="noopener">openpcbotv3</a></td></tr>
-<tr><th>inemaccbot</th><td>Send video and transcription requests from your phone. The queue picks up where it left off.</td><td>Channels</td><td><a href="https://inematds.github.io/inemaccbot/guia/" target="_blank" rel="noopener">inemaccbot</a></td></tr>
-<tr><th>EngineBridge</th><td>Chooses the engine for each step and switches to the designated backup when the quota runs out. Integration with the other systems is still pending.</td><td>Engines</td><td><a href="https://inematds.github.io/enginebridge/guia/" target="_blank" rel="noopener">enginebridge</a></td></tr>
-<tr><th>Skills</th><td>Reusable instructions the AI follows the same way each time. Saved Workflow finds tasks you do repeatedly.</td><td>Rules and knowledge</td><td><a href="https://inematds.github.io/fluxo-salvo/guia/" target="_blank" rel="noopener">Saved Workflow</a></td></tr>
-<tr><th>INEMA Design</th><td>Colors, fonts, writing style, and a record of choices that were rejected</td><td>Rules and knowledge</td><td><a href="https://inematds.github.io/inema-design/guia/" target="_blank" rel="noopener">inema-design</a></td></tr>
-<tr><th>r7ex · rtex</th><td>Production workflows for vertical reels with an avatar</td><td>Production</td><td><a href="https://inematds.github.io/r7ex/guia/" target="_blank" rel="noopener">r7ex</a> · <a href="https://inematds.github.io/rtex/guia/" target="_blank" rel="noopener">rtex</a></td></tr>
-<tr><th>Explicavideos</th><td>Explainer videos with an avatar, scenes, and captions</td><td>Production</td><td><a href="https://inematds.github.io/explicavideos/guia/" target="_blank" rel="noopener">explicavideos</a></td></tr>
-<tr><th>yt-pubx</th><td>Publishes to YouTube with a title, description, and thumbnail</td><td>Publishing</td><td><a href="https://inematds.github.io/yt-pubx/guia/" target="_blank" rel="noopener">yt-pubx</a></td></tr>
-<tr><th>Long-Running Tasks</th><td>Keeps an agent on track while it works for hours</td><td>Operations</td><td><a href="https://inematds.github.io/execucao-longa/guia/" target="_blank" rel="noopener">Long-Running Tasks</a></td></tr>
-<tr><th>Vigia</th><td>Waits for a long step to finish, then starts a new session</td><td>Operations</td><td><a href="https://inematds.github.io/espera-sem-voce/guia/" target="_blank" rel="noopener">Unattended Waiting</a></td></tr>
-<tr><th>Zelador</th><td>Runs overnight checks and suggests improvements each week. You decide what to change.</td><td>Learning</td><td><a href="https://inematds.github.io/zelador/guia/" target="_blank" rel="noopener">zelador</a></td></tr>
-<tr><th>Safeguards</th><td>The AI prepares the work, and you approve what gets released</td><td>Rules and knowledge</td><td><a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">AL6 Controls</a> · <a href="https://inematds.github.io/portao-5-perguntas/guia/" target="_blank" rel="noopener">Approval Gate</a></td></tr>
+<tr><th>Jarvis (openpcbotv3)</th><td>Personal assistant you can access through Telegram or the dashboard, with a queue, memory, and tools</td><td>Channels</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">openpcbotv3</a></td></tr>
+<tr><th>inemaccbot</th><td>Send video and transcription requests from your phone. The queue picks up where it left off.</td><td>Channels</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">inemaccbot</a></td></tr>
+<tr><th>EngineBridge</th><td>Chooses the engine for each step and switches to the designated backup when the quota runs out. Integration with the other systems is still pending.</td><td>Engines</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">enginebridge</a></td></tr>
+<tr><th>Skills</th><td>Reusable instructions the AI follows the same way each time. Saved Workflow finds tasks you do repeatedly.</td><td>Rules and knowledge</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Saved Workflow</a></td></tr>
+<tr><th>ARCKHÉ AI Design</th><td>Colors, fonts, writing style, and a record of choices that were rejected</td><td>Rules and knowledge</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">arckhe-design</a></td></tr>
+<tr><th>r7ex · rtex</th><td>Production workflows for vertical reels with an avatar</td><td>Production</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">r7ex</a> · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">rtex</a></td></tr>
+<tr><th>Explicavideos</th><td>Explainer videos with an avatar, scenes, and captions</td><td>Production</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">explicavideos</a></td></tr>
+<tr><th>yt-pubx</th><td>Publishes to YouTube with a title, description, and thumbnail</td><td>Publishing</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">yt-pubx</a></td></tr>
+<tr><th>Long-Running Tasks</th><td>Keeps an agent on track while it works for hours</td><td>Operations</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Long-Running Tasks</a></td></tr>
+<tr><th>Vigia</th><td>Waits for a long step to finish, then starts a new session</td><td>Operations</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Unattended Waiting</a></td></tr>
+<tr><th>Zelador</th><td>Runs overnight checks and suggests improvements each week. You decide what to change.</td><td>Learning</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">zelador</a></td></tr>
+<tr><th>Safeguards</th><td>The AI prepares the work, and you approve what gets released</td><td>Rules and knowledge</td><td><a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">AL6 Controls</a> · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Approval Gate</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -602,16 +601,16 @@
 <section id="semana"><div class="wrap">
 <p class="kicker">In 7 days</p>
 <h2>Build your own setup from scratch in seven days</h2>
-<p class="sub">In the next INEMA demo, someone starts from scratch and builds their own AI setup, one piece per day. All eight steps above fit into the week.</p>
+<p class="sub">In the next ARCKHÉ AI demo, someone starts from scratch and builds their own AI setup, one piece per day. All eight steps above fit into the week.</p>
 <ol class="dias7">
-<li><span class="dia">Day 1</span><h3>Rules and environment</h3><p>Set up a dedicated folder, run the agent in the terminal, and write a rules file that defines what it can do, what it can't do, and how you like to work.</p><span class="passo-ref">Step 1 · <a href="https://inematds.github.io/agente-por-pecas-kit/guia/" target="_blank" rel="noopener">Modular Agent</a></span></li>
-<li><span class="dia">Day 2</span><h3>Knowledge and skills</h3><p>Put what you know into files the AI reads before it starts, and turn a task you repeat into a skill.</p><span class="passo-ref">Step 2 · <a href="https://inematds.github.io/fluxo-salvo/guia/" target="_blank" rel="noopener">Saved Workflow</a></span></li>
-<li><span class="dia">Day 3</span><h3>Your first production engine</h3><p>Use your first production line to complete one of the week's deliverables from the initial request to the finished file.</p><span class="passo-ref">Step 3 · <a href="https://inematds.github.io/explicavideos/guia/" target="_blank" rel="noopener">Explicavideos</a> · <a href="https://inematds.github.io/r7ex/guia/" target="_blank" rel="noopener">r7ex</a></span></li>
-<li><span class="dia">Day 4</span><h3>Communication from your phone</h3><p>Use a bot with a queue to submit requests from anywhere and track progress without opening your computer.</p><span class="passo-ref">Step 4 · <a href="https://inematds.github.io/inemaccbot/guia/" target="_blank" rel="noopener">inemaccbot</a></span></li>
-<li><span class="dia">Day 5</span><h3>Delegation and approval</h3><p>The AI prepares the work and you approve it. Safeguards block risky actions, and a reviewer checks the work independently.</p><span class="passo-ref">Step 5 · <a href="https://inematds.github.io/controle-al6/guia/" target="_blank" rel="noopener">AL6 Controls</a> · <a href="https://inematds.github.io/portao-5-perguntas/guia/" target="_blank" rel="noopener">5-Question Approval Gate</a></span></li>
-<li><span class="dia">Day 6</span><h3>Autonomous execution and recovery</h3><p>Schedule routines, verify that tasks that run for hours actually finish, and use a backup engine when you run out of quota.</p><span class="passo-ref">Steps 6 and 8 · <a href="https://inematds.github.io/execucao-longa/guia/" target="_blank" rel="noopener">Long-Running Tasks</a> · <a href="https://inematds.github.io/enginebridge/guia/" target="_blank" rel="noopener">EngineBridge</a></span></li>
-<li><span class="dia">Day 7</span><h3>Monitoring and continuous improvement</h3><p>Log failures, run a morning check that sends alerts, and make a weekly list of what to improve.</p><span class="passo-ref">Step 7 · <a href="https://inematds.github.io/zelador/guia/" target="_blank" rel="noopener">Zelador</a></span></li>
-<li class="fim"><span class="dia">Afterward</span><h3>Measure and share the whole story</h3><p>Measure your level before day 1 and after day 7, then publish the full account, including the difficulties you ran into.</p><span class="passo-ref">Yardstick · <a href="https://inematds.github.io/nivel-ia/guia/" target="_blank" rel="noopener">AI Level</a></span></li>
+<li><span class="dia">Day 1</span><h3>Rules and environment</h3><p>Set up a dedicated folder, run the agent in the terminal, and write a rules file that defines what it can do, what it can't do, and how you like to work.</p><span class="passo-ref">Step 1 · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Modular Agent</a></span></li>
+<li><span class="dia">Day 2</span><h3>Knowledge and skills</h3><p>Put what you know into files the AI reads before it starts, and turn a task you repeat into a skill.</p><span class="passo-ref">Step 2 · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Saved Workflow</a></span></li>
+<li><span class="dia">Day 3</span><h3>Your first production engine</h3><p>Use your first production line to complete one of the week's deliverables from the initial request to the finished file.</p><span class="passo-ref">Step 3 · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Explicavideos</a> · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">r7ex</a></span></li>
+<li><span class="dia">Day 4</span><h3>Communication from your phone</h3><p>Use a bot with a queue to submit requests from anywhere and track progress without opening your computer.</p><span class="passo-ref">Step 4 · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">inemaccbot</a></span></li>
+<li><span class="dia">Day 5</span><h3>Delegation and approval</h3><p>The AI prepares the work and you approve it. Safeguards block risky actions, and a reviewer checks the work independently.</p><span class="passo-ref">Step 5 · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">AL6 Controls</a> · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">5-Question Approval Gate</a></span></li>
+<li><span class="dia">Day 6</span><h3>Autonomous execution and recovery</h3><p>Schedule routines, verify that tasks that run for hours actually finish, and use a backup engine when you run out of quota.</p><span class="passo-ref">Steps 6 and 8 · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Long-Running Tasks</a> · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">EngineBridge</a></span></li>
+<li><span class="dia">Day 7</span><h3>Monitoring and continuous improvement</h3><p>Log failures, run a morning check that sends alerts, and make a weekly list of what to improve.</p><span class="passo-ref">Step 7 · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">Zelador</a></span></li>
+<li class="fim"><span class="dia">Afterward</span><h3>Measure and share the whole story</h3><p>Measure your level before day 1 and after day 7, then publish the full account, including the difficulties you ran into.</p><span class="passo-ref">Yardstick · <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">AI Level</a></span></li>
 </ol>
 <p class="mut">This is the seven-day plan for the demo, which has yet to be recorded. Once the video is released, it will appear in the videos section of this page.</p>
 </div></section>
@@ -627,7 +626,7 @@
 <div class="duas">
 <figure class="q-img"><img alt="An open laptop on a desk with a small glowing yellow cube beside it" height="507" loading="lazy" src="../assets/q-comeco.jpg" width="760"/></figure>
 <div class="bloco">
-<h3>What INEMA uses today</h3>
+<h3>What ARCKHÉ AI uses today</h3>
 <p>A server with an NVIDIA GPU, virtual private servers (VPS) rented online, and GitHub. The GPU runs models on the server itself. New models need approval because running out of memory can cause crashes.</p>
 </div>
 </div>
@@ -677,7 +676,7 @@
 <h3>What you need</h3>
 <ul class="lista sim">
 <li><div><strong>Claude Code or Codex.</strong><span>These AI agents can read and write files and run programs on your computer. They always ask for your permission. They’re included in the Claude or ChatGPT subscription you already pay for.</span></div></li>
-<li><div><strong>A computer and a dedicated folder.</strong><span>The INEMA setup runs on Linux. Each step’s kit tells you where it was tested.</span></div></li>
+<li><div><strong>A computer and a dedicated folder.</strong><span>The ARCKHÉ AI setup runs on Linux. Each step’s kit tells you where it was tested.</span></div></li>
 <li><div><strong>A task you do every week.</strong><span>You’ll use it to build your first skill and your first production workflow.</span></div></li>
 </ul>
 <p class="mut">The guides cost R$ 0 (checked on December 20, 2026).</p>
@@ -685,9 +684,9 @@
 <div class="bloco">
 <h3>What this page doesn’t promise</h3>
 <ul class="lista">
-<li><div><strong>To install the entire INEMA setup for you.</strong><span>It shows you how the pieces fit together and what order to tackle them in. Each piece has its own kit and guide.</span></div></li>
+<li><div><strong>To install the entire ARCKHÉ AI setup for you.</strong><span>It shows you how the pieces fit together and what order to tackle them in. Each piece has its own kit and guide.</span></div></li>
 <li><div><strong>That everything is ready.</strong><span>Observador is still in development. We’re still connecting EngineBridge to the systems.</span></div></li>
-<li><div><strong>That you’ll get the same results.</strong><span>The numbers in Measured show what we recorded in the INEMA setup over one day. Your results may vary.</span></div></li>
+<li><div><strong>That you’ll get the same results.</strong><span>The numbers in Measured show what we recorded in the ARCKHÉ AI setup over one day. Your results may vary.</span></div></li>
 </ul>
 </div>
 </div>
@@ -709,13 +708,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the guide at https://inematds.github.io/exb-pub/guia/en/ and the README and PLAYBOOK in the https://github.com/inematds/exb-pub repository. They show the nine layers of INEMA’s AI setup and the eight steps for building your own. Ask me up to five questions about how I use AI today. Then tell me in plain language what level I’m at (AL1 to AL6) and which of the eight steps I should start with. Open the free guide for that step. Wait for me to say yes before you install or change anything. Once I say yes, do step 1 in this folder. Create a rules file that spells out what you can do, what you must ask me before doing (deleting files, using a paid API, or publishing), and how I like things done. When you’re done, show me the file and tell me what to do next.</pre>
+<pre id="pedidoTxt">Read the guide at https://linnoff88-dev.github.io/arckhe-exb-pub/guia/en/ and the README and PLAYBOOK in the https://github.com/linnoff88-dev/arckhe-exb-pub repository. They show the nine layers of ARCKHÉ AI’s AI setup and the eight steps for building your own. Ask me up to five questions about how I use AI today. Then tell me in plain language what level I’m at (AL1 to AL6) and which of the eight steps I should start with. Open the free guide for that step. Wait for me to say yes before you install or change anything. Once I say yes, do step 1 in this folder. Create a rules file that spells out what you can do, what you must ask me before doing (deleting files, using a paid API, or publishing), and how I like things done. When you’re done, show me the file and tell me what to do next.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Just want to see how it works?</h3><p class="mut">This page is all you need. To learn more about a component, open its guide from the component table.</p></div>
-<div class="bloco"><h3>Where can I download it?</h3><p class="mut">There’s no installer. Each component of the setup has its own repository. This repository contains the map and the playbook. You’ll find it at <a href="https://github.com/inematds/exb-pub" target="_blank" rel="noopener">github.com/inematds/exb-pub</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands and files are in the <a href="https://github.com/inematds/exb-pub/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build your setup from scratch, see the <a href="https://github.com/inematds/exb-pub/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Where can I download it?</h3><p class="mut">There’s no installer. Each component of the setup has its own repository. This repository contains the map and the playbook. You’ll find it at <a href="https://github.com/linnoff88-dev/arckhe-exb-pub" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-exb-pub</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">The commands and files are in the <a href="https://github.com/linnoff88-dev/arckhe-exb-pub/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build your setup from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-exb-pub/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -733,7 +732,7 @@
 
 <section id="prova"><div class="wrap">
 <p class="kicker">Measured</p>
-<p class="lamina">INEMA · The setup in numbers · 07 / 07</p>
+<p class="lamina">ARCKHÉ AI · The setup in numbers · 07 / 07</p>
 <h2>How big is the setup? A count from December 20, 2026</h2>
 <div class="numeros">
 <div class="numero"><b>1,385</b><span>projects in the daily project index. Of those, 515 link to a public guide.</span></div>
@@ -759,8 +758,8 @@
 <li><b>Supervise</b><span>with safeguards, checkpoints, and your approval before anything goes out.</span></li>
 <li><b>Improve</b><span>by logging failures, testing changes you can roll back, and setting weekly priorities.</span></li>
 </ol>
-<p class="sub">The setup can become the backbone of everything INEMA does. You can swap out an engine or a tool and keep working the same way.</p>
-<blockquote class="frase"><p>Learn to build your own AI setup. Gain the freedom to choose your tools, the autonomy to create, and the ability to evolve alongside the technology.</p><cite>The idea behind the INEMA Setup</cite></blockquote>
+<p class="sub">The setup can become the backbone of everything ARCKHÉ AI does. You can swap out an engine or a tool and keep working the same way.</p>
+<blockquote class="frase"><p>Learn to build your own AI setup. Gain the freedom to choose your tools, the autonomy to create, and the ability to evolve alongside the technology.</p><cite>The idea behind the ARCKHÉ AI Setup</cite></blockquote>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -768,11 +767,11 @@
 <h2>Questions before you start</h2>
 <div class="faq">
 <details><summary>Do I need to know how to code?</summary><p>No. You say what you want and approve the work. The AI writes the files and runs the commands, always asking for permission first. It helps to know how to open a folder and read what’s inside.</p></details>
-<details><summary>Can I use just Codex or just Claude Code?</summary><p>Yes. INEMA uses both, but every step works with either one. Step 8 adds a backup for when you hit your usage limit.</p></details>
-<details><summary>Are Jarvis, Zelador, and Vigia for sale?</summary><p>No. They’re parts of INEMA. The components table links to an open kit and a free guide for each one.</p></details>
+<details><summary>Can I use just Codex or just Claude Code?</summary><p>Yes. ARCKHÉ AI uses both, but every step works with either one. Step 8 adds a backup for when you hit your usage limit.</p></details>
+<details><summary>Are Jarvis, Zelador, and Vigia for sale?</summary><p>No. They’re parts of ARCKHÉ AI. The components table links to an open kit and a free guide for each one.</p></details>
 <details><summary>How long does it take to set up?</summary><p>It depends on what you already have. You can finish step 1 in an afternoon. Take the remaining steps one at a time, once the previous step works without you watching over it.</p></details>
-<details><summary>What do AL1 through AL6 mean?</summary><p>They’re levels of autonomy. At AL1, you do the work yourself. By AL5, the AI runs on its own. At AL6, the AI suggests improvements for you to approve. See the full scale in the <a href="https://inematds.github.io/nivel-ia/guia/" target="_blank" rel="noopener">AI Levels</a> guide.</p></details>
-<details><summary>Will this work for my business outside of content creation?</summary><p>Yes. The <a href="https://inematds.github.io/exb-negocios/guia/en/" target="_blank" rel="noopener">INEMA Framework for Businesses</a> guide applies the same framework to seven types of businesses (retail, education, agriculture, engineering, consulting, real estate, and accounting). It shows what changes for each one, what you handle yourself, and what the professional handles. The retail example was tested end to end using fictional data.</p></details>
+<details><summary>What do AL1 through AL6 mean?</summary><p>They’re levels of autonomy. At AL1, you do the work yourself. By AL5, the AI runs on its own. At AL6, the AI suggests improvements for you to approve. See the full scale in the <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/" target="_blank" rel="noopener">AI Levels</a> guide.</p></details>
+<details><summary>Will this work for my business outside of content creation?</summary><p>Yes. The <a href="https://linnoff88-dev.github.io/arckhe-exb-pub/guia/en/" target="_blank" rel="noopener">ARCKHÉ AI Framework for Businesses</a> guide applies the same framework to seven types of businesses (retail, education, agriculture, engineering, consulting, real estate, and accounting). It shows what changes for each one, what you handle yourself, and what the professional handles. The retail example was tested end to end using fictional data.</p></details>
 </div>
 </div></div></section>
 
@@ -780,18 +779,18 @@
 
 <section class="fecho"><div class="wrap">
 <h2>Which layer is your setup missing today?</h2>
-<p>Read the INEMA Setup guide and the guides for each step for free at inema.club, right in your browser.</p>
+<p>Read the ARCKHÉ AI Setup guide and the guides for each step for free at arckhe, right in your browser.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
-<p class="tresv"><a href="#visao">Overview</a><a href="https://github.com/inematds/exb-pub/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/inematds/exb-pub" target="_blank" rel="noopener">GitHub repository</a></p>
+<p class="tresv"><a href="#visao">Overview</a><a href="https://github.com/linnoff88-dev/arckhe-exb-pub/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/linnoff88-dev/arckhe-exb-pub" target="_blank" rel="noopener">GitHub repository</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>INEMA Setup · an INEMA guide</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/exb-pub" target="_blank" rel="noopener">GitHub</a>
+    <span>ARCKHÉ AI Setup · an ARCKHÉ AI guide</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-exb-pub" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-exb-pub" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

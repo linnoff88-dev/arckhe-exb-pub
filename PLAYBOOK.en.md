@@ -1,8 +1,8 @@
 # Playbook — build your basic setup, from an empty folder to your first day up and running
 
-**🇺🇸 English** · [Guide](https://inematds.github.io/exb-pub/guia/en/) · [README](README.en.md)
+**🇺🇸 English** · [Guide](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/en/) · [README](README.en.md)
 
-This is the Playbook for INEMA’s three views. The **Roadmap** helps you understand the setup and is in the [guide](https://inematds.github.io/exb-pub/guia/en/). The **Kit** contains the components, each in its own repository. See the table at the end of the [README](README.en.md).
+This is the Playbook for ARCKHÉ AI’s three views. The **Roadmap** helps you understand the setup and is in the [guide](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/en/). The **Kit** contains the components, each in its own repository. See the table at the end of the [README](README.en.md).
 
 ## 1. What you’ll build
 
@@ -14,7 +14,7 @@ A `minha-estrutura` folder with the basics of layers 1, 4, 7, and 8 from the gui
 - **failure and limitation logs** and a scheduled **daily check** that summarizes failures (steps 6 and 7);
 - a **handoff note** for long waits, so a new session can pick up where the previous one stopped.
 
-The bigger components are ready to use in the INEMA kits. Steps 3, 4, and 8 point you to the production workflow, the mobile bot, and engine switching.
+The bigger components are ready to use in the ARCKHÉ AI kits. Steps 3, 4, and 8 point you to the production workflow, the mobile bot, and engine switching.
 
 ```
  you ──► AGENTS.md (rules) ──► agent (Claude Code or Codex)
@@ -168,7 +168,7 @@ grep -c "relatorio-semanal" "$EST/AGENTS.md"               # → 1
 
 To test with the agent, run `claude -p "weekly report" --allowedTools "Read,Glob,Grep,Skill"` from the folder or make the same request in `codex exec`. The agent returns the five lines and the entries it used without changing any files.
 
-To find recurring tasks in your records, use the [Saved Workflow](https://inematds.github.io/fluxo-salvo/guia/) kit.
+To find recurring tasks in your records, use the [Saved Workflow](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) kit.
 
 ### Step 3 — Your first production workflow (layer 5)
 
@@ -176,9 +176,9 @@ To find recurring tasks in your records, use the [Saved Workflow](https://inemat
 **Who does it** — 🤖 The agent sets up the workflow from an existing kit. 🧠 You approve the result.
 
 Pick the workflow that best fits your deliverable and follow its guide:
-[Explicavideos](https://inematds.github.io/explicavideos/guia/) (explainer videos) ·
-[r7ex](https://inematds.github.io/r7ex/guia/) (reels) ·
-[Modular Agent](https://inematds.github.io/agente-por-pecas-kit/guia/) (general-purpose agent).
+[Explicavideos](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) (explainer videos) ·
+[r7ex](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) (reels) ·
+[Modular Agent](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) (general-purpose agent).
 
 **Check your work** — Submit the same request twice. The deliverable comes through both times without any additional explanation.
 
@@ -187,7 +187,7 @@ Pick the workflow that best fits your deliverable and follow its guide:
 **Goal** — Make and track requests from anywhere, with a queue that keeps each request.
 **Who does it** — ⚙️ The bot handles requests. 🧠 You create the bot in Telegram.
 
-Follow the [inemaccbot](https://inematds.github.io/inemaccbot/guia/) guide.
+Follow the [inemaccbot](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) guide.
 
 **Check your work** — Send a request from your phone. It appears in the queue, and the bot sends back the file.
 
@@ -255,7 +255,7 @@ EOF
 
 In Claude Code, `settings.json` enables the hook for every terminal command. `PreToolUse` means the hook runs before the tool is used. In Codex, use the mode that asks for your approval before running a command. You can use `trava.py` to check a command manually, as shown below.
 
-For a full simulation of the safeguards, including an out-of-scope permission request, an isolated test, a review, and a pause, use [AL6 Control](https://inematds.github.io/controle-al6/guia/). To review an agent’s next action before approving it, use the [Five-Question Gate](https://inematds.github.io/portao-5-perguntas/guia/).
+For a full simulation of the safeguards, including an out-of-scope permission request, an isolated test, a review, and a pause, use [AL6 Control](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/). To review an agent’s next action before approving it, use the [Five-Question Gate](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/).
 
 **Check your work**
 
@@ -339,7 +339,7 @@ cp "$EST/rotinas/ronda.service" "$EST/rotinas/ronda.timer" ~/.config/systemd/use
 systemctl --user daemon-reload && systemctl --user enable --now ronda.timer
 ```
 
-To keep an agent on track for hours, use the [Long-Running Tasks](https://inematds.github.io/execucao-longa/guia/) kit. It covers how to verify completion, save progress to files, and decide when to stop. For a watcher that checks the handoff note periodically and starts a new session, use [Unattended Waiting](https://inematds.github.io/espera-sem-voce/guia/).
+To keep an agent on track for hours, use the [Long-Running Tasks](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) kit. It covers how to verify completion, save progress to files, and decide when to stop. For a watcher that checks the handoff note periodically and starts a new session, use [Unattended Waiting](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/).
 
 **Check your work**
 
@@ -362,7 +362,7 @@ echo "| $(date +%d/%m/%Y) | example: the script stopped without warning | set a 
 tail -1 "$EST/LIMITES.md"   # → the line the hook wrote during the check in step 5
 ```
 
-Remove the sample entry after the check. For a fuller check that reviews your machine’s scheduled tasks overnight and suggests improvements each week, use [Zelador (the caretaker)](https://inematds.github.io/zelador/guia/). It flags issues and proposes fixes. You decide what to change.
+Remove the sample entry after the check. For a fuller check that reviews your machine’s scheduled tasks overnight and suggests improvements each week, use [Zelador (the caretaker)](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/). It flags issues and proposes fixes. You decide what to change.
 
 **Check your work**
 
@@ -375,7 +375,7 @@ bash "$EST/rotinas/ronda.sh"   # → <date and time> check: 1 failure(s) in the 
 **Goal** — A designated backup account or engine takes over when the subscription quota runs out.
 **Who does it** — ⚙️ The program picks the backup. 🧠 You specify which engine can take over for which.
 
-See the [EngineBridge](https://inematds.github.io/enginebridge/guia/) guide for setup. Its core runs locally. Integration with INEMA’s live systems is still pending.
+See the [EngineBridge](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) guide for setup. Its core runs locally. Integration with ARCKHÉ AI’s live systems is still pending.
 
 **Check your work** — Simulate an exhausted quota. A step assigned to Claude Code runs in Codex. The EngineBridge guide shows how.
 
@@ -389,7 +389,7 @@ See the [EngineBridge](https://inematds.github.io/enginebridge/guia/) guide for 
 
 ## 6. Troubleshooting
 
-These issues came up while setting up and running this playbook and the INEMA components.
+These issues came up while setting up and running this playbook and the ARCKHÉ AI components.
 
 | Symptom | Cause | Fix |
 |---|---|---|
@@ -402,4 +402,4 @@ These issues came up while setting up and running this playbook and the INEMA co
 
 - Replace the skill from step 2 with the task you repeat most often.
 - Add the dangerous commands from your work to `trava.py`, including commands that publish, spend money, or delete files.
-- Once steps 1 through 7 have been running for a week without your supervision, see where you land on the [AI Level](https://inematds.github.io/nivel-ia/guia/) scale.
+- Once steps 1 through 7 have been running for a week without your supervision, see where you land on the [AI Level](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) scale.

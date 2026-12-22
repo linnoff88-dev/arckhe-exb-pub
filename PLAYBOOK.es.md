@@ -1,8 +1,8 @@
 # Playbook — arma tu estructura mínima, desde una carpeta vacía hasta el primer día de funcionamiento
 
-**🌎 Español** · [Guía](https://inematds.github.io/exb-pub/guia/es/) · [README](README.es.md)
+**🌎 Español** · [Guía](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/es/) · [README](README.es.md)
 
-Este es el «Playbook» de las tres visiones de INEMA. El **Roadmap** (para entender) está en la [guía](https://inematds.github.io/exb-pub/guia/es/). El **Kit** reúne las piezas, cada una en su repositorio (consulta la tabla al final del [README](README.es.md)).
+Este es el «Playbook» de las tres visiones de ARCKHÉ AI. El **Roadmap** (para entender) está en la [guía](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/es/). El **Kit** reúne las piezas, cada una en su repositorio (consulta la tabla al final del [README](README.es.md)).
 
 ## 1. Lo que vas a construir
 
@@ -14,7 +14,7 @@ Una carpeta `minha-estrutura` con la base de las capas 1, 4, 7 y 8 de la guía. 
 - los **registros de fallas y límites** y una **ronda diaria** programada que resume lo que falló (pasos 6 y 7);
 - la **nota** para esperas largas, que permite que una sesión nueva retome el trabajo donde quedó.
 
-Las piezas grandes (línea de producción, bot para el celular y cambio de motor) ya están listas en los kits de INEMA. Los pasos 3, 4 y 8 te indican dónde encontrarlas.
+Las piezas grandes (línea de producción, bot para el celular y cambio de motor) ya están listas en los kits de ARCKHÉ AI. Los pasos 3, 4 y 8 te indican dónde encontrarlas.
 
 ```
  tú ──► AGENTS.md (reglas) ──► agente (Claude Code o Codex)
@@ -174,7 +174,7 @@ grep -c "relatorio-semanal" "$EST/AGENTS.md"               # → 1
 
 Para probar con el agente, ejecuta `claude -p "informe semanal" --allowedTools "Read,Glob,Grep,Skill"` en la carpeta o haz el mismo pedido con `codex exec`. Debe devolverte las 5 líneas y las líneas que usó como prueba, sin modificar archivos.
 
-Para encontrar en tus registros las tareas que repites, usa el kit [Flujo guardado](https://inematds.github.io/fluxo-salvo/guia/).
+Para encontrar en tus registros las tareas que repites, usa el kit [Flujo guardado](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/).
 
 ### Paso 3 — Tu primera línea de producción (capa 5)
 
@@ -185,9 +185,9 @@ Completa una entrega de la semana de principio a fin con el mismo flujo.
 🤖 El agente arma la línea a partir de un kit listo. 🧠 Tú apruebas el resultado.
 
 Elige la línea que más se parezca a tu entrega y sigue su guía.
-[Explicavideos](https://inematds.github.io/explicavideos/guia/) (video explicativo) ·
-[r7ex](https://inematds.github.io/r7ex/guia/) (reels) ·
-[Agente por piezas](https://inematds.github.io/agente-por-pecas-kit/guia/) (agente de uso general).
+[Explicavideos](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) (video explicativo) ·
+[r7ex](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) (reels) ·
+[Agente por piezas](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/) (agente de uso general).
 
 **Verificación**  
 El mismo pedido produce la entrega dos veces seguidas sin que tengas que volver a explicarlo.
@@ -200,7 +200,7 @@ Haz pedidos desde cualquier lugar y sigue su avance en una cola que los conserva
 **Quién lo hace**  
 🧠 Tú creas el bot en Telegram. ⚙️ El bot recibe y gestiona los pedidos.
 
-Sigue la guía de [inemaccbot](https://inematds.github.io/inemaccbot/guia/).
+Sigue la guía de [inemaccbot](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/).
 
 **Verificación**  
 Un pedido que envías desde el celular aparece en la cola y recibes el archivo de vuelta.
@@ -272,7 +272,7 @@ EOF
 
 En Claude Code, `settings.json` activa el hook para cada comando de terminal. `PreToolUse` significa que se ejecuta antes de usar la herramienta. En Codex, usa el modo que te pide aprobación antes de ejecutar comandos. Puedes usar `trava.py` para revisar un comando a mano, como en la verificación de abajo.
 
-Para ver una simulación completa de los bloqueos, con un permiso fuera del alcance, una prueba aislada, una revisión y una pausa, usa [Control AL6](https://inematds.github.io/controle-al6/guia/). Para revisar la próxima acción de un agente antes del clic, consulta [Las 5 preguntas de aprobación](https://inematds.github.io/portao-5-perguntas/guia/).
+Para ver una simulación completa de los bloqueos, con un permiso fuera del alcance, una prueba aislada, una revisión y una pausa, usa [Control AL6](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/). Para revisar la próxima acción de un agente antes del clic, consulta [Las 5 preguntas de aprobación](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/).
 
 **Verificación**
 
@@ -359,7 +359,7 @@ cp "$EST/rotinas/ronda.service" "$EST/rotinas/ronda.timer" ~/.config/systemd/use
 systemctl --user daemon-reload && systemctl --user enable --now ronda.timer
 ```
 
-Para que el agente trabaje durante horas con una forma de verificar que terminó, un registro del estado en archivos y reglas para detenerse, usa el kit [Ejecución larga](https://inematds.github.io/execucao-longa/guia/). Para que un proceso revise la nota cada cierto tiempo e inicie una sesión nueva, usa [Espera sin ti](https://inematds.github.io/espera-sem-voce/guia/).
+Para que el agente trabaje durante horas con una forma de verificar que terminó, un registro del estado en archivos y reglas para detenerse, usa el kit [Ejecución larga](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/). Para que un proceso revise la nota cada cierto tiempo e inicie una sesión nueva, usa [Espera sin ti](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/).
 
 **Verificación**
 
@@ -385,7 +385,7 @@ echo "| $(date +%d/%m/%Y) | ejemplo: el script se detuvo sin avisar | poner un l
 tail -1 "$EST/LIMITES.md"   # → la línea que escribió el hook durante la verificación del paso 5
 ```
 
-Borra la línea de ejemplo después de la verificación. Para una ronda completa, usa [Zelador](https://inematds.github.io/zelador/guia/). Revisa las rutinas de la computadora de madrugada y reúne cada semana los problemas y las mejoras que propone. Tú decides qué aplicar.
+Borra la línea de ejemplo después de la verificación. Para una ronda completa, usa [Zelador](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/). Revisa las rutinas de la computadora de madrugada y reúne cada semana los problemas y las mejoras que propone. Tú decides qué aplicar.
 
 **Verificación**
 
@@ -401,7 +401,7 @@ Una segunda cuenta o un segundo motor que hayas configurado toma el relevo cuand
 **Quién lo hace**  
 🧠 Tú indicas qué motor puede sustituir a cuál. ⚙️ El programa elige el reemplazo.
 
-Sigue la guía de [EngineBridge](https://inematds.github.io/enginebridge/guia/). Su núcleo funciona en la computadora. La integración con los sistemas de INEMA sigue pendiente.
+Sigue la guía de [EngineBridge](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/). Su núcleo funciona en la computadora. La integración con los sistemas de ARCKHÉ AI sigue pendiente.
 
 **Verificación**  
 Una etapa asignada a Claude Code se ejecuta con Codex cuando simulas que la cuota se agotó. La guía de EngineBridge muestra cómo hacerlo.
@@ -416,7 +416,7 @@ Una etapa asignada a Claude Code se ejecuta con Codex cuando simulas que la cuot
 
 ## 6. Si algo falla
 
-Estos son los errores que aparecieron al armar y ejecutar este playbook y al usar las piezas de INEMA.
+Estos son los errores que aparecieron al armar y ejecutar este playbook y al usar las piezas de ARCKHÉ AI.
 
 | Síntoma | Causa | Corrección |
 |---|---|---|
@@ -429,4 +429,4 @@ Estos son los errores que aparecieron al armar y ejecutar este playbook y al usa
 
 - Sustituye la skill del paso 2 por la tarea que más repites.
 - Agrega a `trava.py` los comandos peligrosos de tu trabajo, como los que publican, hacen pagos o borran archivos.
-- Cuando los pasos 1 a 7 funcionen durante una semana sin que tengas que supervisarlos, mide tu avance con [Nivel de IA](https://inematds.github.io/nivel-ia/guia/).
+- Cuando los pasos 1 a 7 funcionen durante una semana sin que tengas que supervisarlos, mide tu avance con [Nivel de IA](https://linnoff88-dev.github.io/arckhe-exb-pub/guia/).
